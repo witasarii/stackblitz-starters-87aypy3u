@@ -1,0 +1,177 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+
+  background-image: url('https://kodacampmain.github.io/assets-library/img/background.jpg');
+  background-size: cover;
+  background-position: center;
+
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.overlay {
+  min-height: 100vh;
+
+  background: rgba(0, 0, 0, 0.35);
+
+  padding: 30px 80px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  color: white;
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.logo-box {
+  width: 32px;
+  height: 32px;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3px;
+}
+
+.logo-box div {
+  background: #ff6600;
+}
+
+.hero {
+  margin-top: 60px;
+  margin-bottom: 40px;
+  margin-left: 70px;
+}
+
+.hero p {
+  color: white;
+  font-family: 'Rancho', cursive;
+  width: 80%;
+  font-size: 48px;
+  line-height: 1.3;
+
+  max-width: 1000px;
+
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+hr {
+  border: none;
+  height: 2px;
+  background: white;
+  margin-bottom: 35px;
+}
+
+.card {
+  background: white;
+
+  padding: 25px 35px;
+
+  border-radius: 8px;
+
+  margin-bottom: 30px;
+}
+
+.card-blue {
+  border: 3px solid #2f66ff;
+}
+
+.card-orange {
+  border: 3px solid #ff6600;
+}
+
+.card-blue h3 {
+  color: #ff6600;
+  margin-bottom: 15px;
+  font-weight: normal;
+}
+
+.card-orange h3 {
+  color: #2f66ff;
+  margin-bottom: 15px;
+  font-weight: normal;
+}
+
+.card ol,
+.card ul {
+  margin-left: 25px;
+}
+
+.card li {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.card-orange li {
+  color: #2f66ff;
+}
+
+button {
+  width: 100%;
+
+  border: none;
+
+  background: #ff6600;
+  color: white;
+
+  font-size: 20px;
+  font-weight: bold;
+
+  padding: 18px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+footer {
+  margin-top: 40px;
+}
+
+footer p {
+  text-align: center;
+  color: white;
+
+  font-size: 30px;
+  font-style: italic;
+
+  margin-top: 20px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .overlay {
+    padding: 20px;
+  }
+
+  header h1 {
+    font-size: 36px;
+  }
+
+  .hero p {
+    font-size: 32px;
+  }
+
+  .card li {
+    font-size: 18px;
+  }
+
+  footer p {
+    font-size: 22px;
+  }
+}
